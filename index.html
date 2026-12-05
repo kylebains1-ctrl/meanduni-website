@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Me&amp;Uni: make friends at uni</title>
+  <meta name="description" content="Me&amp;Uni is a friend-making app for verified university students in the UK. Meet people on your course, in your halls or across your city. Coming soon to iPhone and Android.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#F4F1E8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0A1820" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://meanduni.com/">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/Gelasio-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Me&amp;Uni: make friends at uni">
+  <meta property="og:description" content="A friend-making app for verified university students in the UK. Because uni's better together.">
+  <meta property="og:url" content="https://meanduni.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+</head>
+<body>
+  <!-- Line icons (Lucide, ISC licence), drawn once and reused below. -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9h18l-1.5-5h-15z"/><path d="M5 9v11h14V9"/><path d="M10 20v-5h4v5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to the content</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="wordmark" href="/" aria-label="Me&amp;Uni home">Me&amp;Uni</a>
+      <nav aria-label="On this page">
+        <a class="more" href="#how">How it works</a>
+        <a class="more" href="#safety">Safety</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">For university students in the UK · 18+</p>
+          <h1>Find your people at uni.</h1>
+          <p class="slogan">Because uni’s better together</p>
+          <p class="lead">Me&amp;Uni is a friend-making app for verified university students. Meet people on your course, in your halls or across your city. It’s for friends, not dating.</p>
+          <div class="pills">
+            <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Coming soon to iPhone and Android</span>
+          </div>
+        </div>
+        <aside class="beta" aria-labelledby="beta-title">
+          <span class="amp" aria-hidden="true">&amp;</span>
+          <span class="badge">Invite-only beta</span>
+          <h2 id="beta-title">Starting at a few universities first</h2>
+          <p>We’re testing Me&amp;Uni with a small group of students before it opens to everyone. Want your uni to be next, or want to help us test?</p>
+          <a class="button" href="mailto:enquiries@meanduni.com?subject=Me%26Uni%20beta"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email enquiries@meanduni.com</a>
+        </aside>
+      </div>
+    </div>
+
+    <section aria-labelledby="why-title">
+      <div class="wrap">
+        <p class="label">Why Me&amp;Uni</p>
+        <h2 id="why-title">Uni’s easier with friends</h2>
+        <p class="intro">Starting uni, changing halls or just wanting a wider circle? Me&amp;Uni helps you meet students you’d actually get on with.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div>
+            <h3>Verified students only</h3>
+            <p>Everyone confirms a UK university email and passes an 18+ age check, so you know who you’re talking to.</p>
+          </div>
+          <div class="card">
+            <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
+            <h3>Friends, not dating</h3>
+            <p>Meet people on your course, in your halls or at other universities across your city.</p>
+          </div>
+          <div class="card">
+            <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></div>
+            <h3>What’s on near you</h3>
+            <p>Events, news and student offers for your city, all in one place.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="label">How it works</p>
+        <h2 id="how-title">Three steps to new friends</h2>
+        <ol class="steps">
+          <li>
+            <h3>Sign up with your uni email</h3>
+            <p>We send a code to your student address. More than 100 UK universities are included.</p>
+          </li>
+          <li>
+            <h3>Swipe to find people</h3>
+            <p>Like the students you’d like to meet, or pass. Nobody is ever told when you pass.</p>
+          </li>
+          <li>
+            <h3>Match and chat</h3>
+            <p>When you both like each other, it’s a match, and you can start chatting.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="safety" aria-labelledby="safety-title">
+      <div class="wrap">
+        <div class="band">
+          <p class="label">Safety</p>
+          <h2 id="safety-title">Built to keep you safe</h2>
+          <p class="intro">Me&amp;Uni is only for adults at UK universities, and safety is part of every screen.</p>
+          <ul>
+            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></div><div><strong>18+ students only</strong><span>A university email and an age check for everyone.</span></div></li>
+            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></div><div><strong>Report or block anyone</strong><span>From any profile or chat. Every report is read by a person.</span></div></li>
+            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></div><div><strong>Photos checked first</strong><span>Every photo is checked before anyone else can see it.</span></div></li>
+            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div><div><strong>Your location stays private</strong><span>Only ever shown as a rough distance, and only if you choose to share it.</span></div></li>
+          </ul>
+          <p class="help">Worried about someone? Email <a href="mailto:safety@meanduni.com">safety@meanduni.com</a>. If you’re in danger, call 999.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Businesses and contact">
+      <div class="wrap split">
+        <div class="card" id="businesses">
+          <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></div>
+          <h2>For businesses</h2>
+          <p>Local businesses and student-run businesses can reach students in their city through Me&amp;Uni’s What’s on page. Every promotion is clearly labelled.</p>
+          <p class="more"><a href="mailto:promotions@meanduni.com?subject=Promoting%20on%20Me%26Uni">Email promotions@meanduni.com</a> to find out more.</p>
+        </div>
+        <div class="card" id="contact">
+          <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div>
+          <h2>Contact us</h2>
+          <ul class="contacts">
+            <li><b>Enquiries</b><a href="mailto:enquiries@meanduni.com">enquiries@meanduni.com</a></li>
+            <li><b>Promotions</b><a href="mailto:promotions@meanduni.com">promotions@meanduni.com</a></li>
+            <li><b>Safety</b><a href="mailto:safety@meanduni.com">safety@meanduni.com</a></li>
+            <li><b>Security</b><a href="mailto:security@meanduni.com">security@meanduni.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="wordmark" href="/">Me&amp;Uni</a>
+      <p class="slogan">Because uni’s better together</p>
+      <!-- UK law requires the company's registered name, number, place of registration and registered office on its website (Companies House, checked 5 Dec 2026). -->
+      <p>Me&amp;Uni is a trading name of MEANDUNI LIMITED, a company registered in England and Wales (company number 16746654). Registered office: 23 Carisbrook Terrace, Chiseldon, Swindon, England, SN4 0LW.</p>
+      <p>This website doesn’t use cookies, analytics or any tracking. Our web host, GitHub, keeps standard server logs, including IP addresses, for security. The app’s privacy policy and terms will be linked here before the app launches.</p>
+      <p>© 2026 MEANDUNI LIMITED</p>
+    </div>
+  </footer>
+</body>
+</html>
