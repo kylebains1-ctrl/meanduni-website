@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Me&amp;Uni: make friends at uni</title>
   <meta name="description" content="Me&amp;Uni is a friend-making app for verified university students in the UK. Meet people on your course, in your halls or across your city. Coming soon to iPhone and Android.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#F4F1E8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0A1820" media="(prefers-color-scheme: dark)">
@@ -64,8 +64,16 @@
         <aside class="beta" aria-labelledby="beta-title">
           <span class="amp" aria-hidden="true">&amp;</span>
           <span class="badge">Invite-only beta</span>
-          <h2 id="beta-title">Starting at a few universities first</h2>
-          <p>We’re testing Me&amp;Uni with a small group of students before it opens to everyone. Want your uni to be next, or want to help us test?</p>
+          <h2 id="beta-title">The beta opens on 1&nbsp;February&nbsp;2027</h2>
+          <p>We’re starting with students at universities in Birmingham, Bristol, Coventry, Leicester and Nottingham, before Me&amp;Uni opens to everyone.</p>
+          <div class="countdown" id="countdown" data-target="2027-02-01T00:00:00Z" role="timer" aria-label="Time until the beta opens" hidden>
+            <div><span data-unit="days">0</span><small>days</small></div>
+            <div><span data-unit="hours">00</span><small>hours</small></div>
+            <div><span data-unit="minutes">00</span><small>minutes</small></div>
+            <div><span data-unit="seconds">00</span><small>seconds</small></div>
+          </div>
+          <p id="countdown-done" hidden><strong>The beta is open.</strong></p>
+          <p>Want your uni to be next, or want to help us test?</p>
           <a class="button" href="mailto:enquiries@meanduni.com?subject=Me%26Uni%20beta"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email enquiries@meanduni.com</a>
         </aside>
       </div>
@@ -166,5 +174,6 @@
       <p>© 2026 MEANDUNI LIMITED</p>
     </div>
   </footer>
+  <script src="countdown.js" defer></script>
 </body>
 </html>

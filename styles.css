@@ -108,6 +108,14 @@ p { margin: 0; }
 .beta a.button { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; min-height: 48px; padding: 10px 22px; border-radius: 999px; background: var(--on-hero); color: var(--navy); font-weight: 600; text-decoration: none; }
 .beta a.button:hover { opacity: 0.92; }
 .beta a.button .icon { width: 18px; height: 18px; }
+.countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 20px; }
+.countdown[hidden] { display: none; }
+.countdown div { background: rgba(244, 241, 232, 0.1); border: 1px solid rgba(244, 241, 232, 0.16); border-radius: 16px; padding: 12px 6px 10px; text-align: center; }
+.countdown span { display: block; font-family: var(--serif); font-size: 34px; line-height: 1.1; color: var(--on-hero); font-variant-numeric: tabular-nums; }
+.countdown small { display: block; margin-top: 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--on-hero-muted); }
+.countdown div { min-width: 0; }
+.beta a.button { max-width: 100%; box-sizing: border-box; }
+@media (max-width: 400px) { .beta { padding: 28px 20px 24px; } .countdown { gap: 6px; } .countdown div { padding: 10px 2px 8px; border-radius: 12px; } .countdown span { font-size: 24px; } .countdown small { font-size: 9.5px; letter-spacing: 0; } .beta a.button { padding: 10px 16px; font-size: 15px; } }
 
 @media (max-width: 860px) {
   .hero { padding: 48px 0 40px; }
