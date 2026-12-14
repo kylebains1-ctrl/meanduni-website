@@ -189,3 +189,9 @@ footer p { max-width: 52em; }
 .doc ul { padding-left: 22px; }
 .doc li { margin-top: 6px; }
 .doc .updated { color: var(--muted); font-size: 15px; margin-top: 10px; }
+
+/* Logo next to the wordmark (14 Dec 2026): the app icon, with the app-icon corner rounding. */
+.wordmark { display: inline-flex; align-items: center; gap: 12px; }
+.wordmark .logo { width: 40px; height: 40px; border-radius: 9px; flex: none; }
+footer .wordmark .logo { width: 34px; height: 34px; border-radius: 8px; }
+footer .wordmark { justify-self: start; }
