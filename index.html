@@ -23,7 +23,7 @@
   <meta property="og:image:alt" content="The Me&amp;Uni logo">
 </head>
 <body>
-  <!-- Line icons (Lucide, ISC licence), drawn once and reused below. -->
+  <!-- Line icons (Lucide, ISC licence) and the illustrated people from the app (app/src/ui/portrait.tsx), drawn once and reused below. -->
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
@@ -31,11 +31,22 @@
     <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
     <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
     <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
     <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9h18l-1.5-5h-15z"/><path d="M5 9v11h14V9"/><path d="M10 20v-5h4v5"/></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <defs>
+      <g id="p-a"><path d="M20 600L34 380C40 304 88 262 150 262C212 262 260 304 266 380L280 600Z" fill="#4ca3a0"/><path d="M150 262C212 262 260 304 266 380L280 600L242 600L232 380C228 322 198 284 150 276Z" fill="#3b7f7d" opacity=".35"/><circle cx="90.7" cy="142" r="30" fill="#3A271C"/><circle cx="97.7" cy="120.7" r="30" fill="#3A271C"/><circle cx="111" cy="103.3" r="30" fill="#3A271C"/><circle cx="129.2" cy="92" r="30" fill="#3A271C"/><circle cx="150" cy="88" r="30" fill="#3A271C"/><circle cx="170.8" cy="92" r="30" fill="#3A271C"/><circle cx="189" cy="103.3" r="30" fill="#3A271C"/><circle cx="202.3" cy="120.7" r="30" fill="#3A271C"/><circle cx="209.3" cy="142" r="30" fill="#3A271C"/><circle cx="96" cy="190" r="22" fill="#3A271C"/><circle cx="204" cy="190" r="22" fill="#3A271C"/><path d="M130 200L130 252C138 264 162 264 170 252L170 200Z" fill="#ba8864"/><path d="M124 262C132 282 168 282 176 262Z" fill="#ba8864"/><ellipse cx="101" cy="166" rx="9" ry="13" fill="#ba8864"/><ellipse cx="199" cy="166" rx="9" ry="13" fill="#ba8864"/><ellipse cx="150" cy="160" rx="50" ry="60" fill="#D39A72"/><path d="M150 100C180 102 200 128 200 160C200 196 178 220 150 220C172 204 182 184 182 160C182 132 170 112 150 100Z" fill="#000" opacity=".06"/><circle cx="116" cy="122" r="19" fill="#3A271C"/><circle cx="138" cy="110" r="21" fill="#3A271C"/><circle cx="162" cy="110" r="21" fill="#3A271C"/><circle cx="184" cy="122" r="19" fill="#3A271C"/></g>
+      <g id="p-b"><path d="M20 600L34 380C40 304 88 262 150 262C212 262 260 304 266 380L280 600Z" fill="#c27693"/><path d="M150 262C212 262 260 304 266 380L280 600L242 600L232 380C228 322 198 284 150 276Z" fill="#975c73" opacity=".35"/><path d="M90 160C84 96 122 76 150 76C180 76 218 96 212 160C214 214 222 258 236 300L64 300C78 258 86 214 90 160Z" fill="#DDB46E"/><path d="M130 200L130 252C138 264 162 264 170 252L170 200Z" fill="#d8baa2"/><path d="M124 262C132 282 168 282 176 262Z" fill="#d8baa2"/><ellipse cx="101" cy="166" rx="9" ry="13" fill="#d8baa2"/><ellipse cx="199" cy="166" rx="9" ry="13" fill="#d8baa2"/><ellipse cx="150" cy="160" rx="50" ry="60" fill="#F6D3B8"/><path d="M150 100C180 102 200 128 200 160C200 196 178 220 150 220C172 204 182 184 182 160C182 132 170 112 150 100Z" fill="#000" opacity=".06"/><path d="M100 162C96 110 122 90 150 90C180 90 206 110 200 162C198 140 190 128 178 122C160 132 132 134 112 128C106 138 102 150 100 162Z" fill="#DDB46E"/></g>
+      <g id="p-c"><path d="M20 600L34 380C40 304 88 262 150 262C212 262 260 304 266 380L280 600Z" fill="#3c5186"/><path d="M150 262C212 262 260 304 266 380L280 600L242 600L232 380C228 322 198 284 150 276Z" fill="#2f3f69" opacity=".35"/><path d="M130 200L130 252C138 264 162 264 170 252L170 200Z" fill="#794c31"/><path d="M124 262C132 282 168 282 176 262Z" fill="#794c31"/><ellipse cx="101" cy="166" rx="9" ry="13" fill="#794c31"/><ellipse cx="199" cy="166" rx="9" ry="13" fill="#794c31"/><ellipse cx="150" cy="160" rx="50" ry="60" fill="#8A5638"/><path d="M150 100C180 102 200 128 200 160C200 196 178 220 150 220C172 204 182 184 182 160C182 132 170 112 150 100Z" fill="#000" opacity=".06"/><path d="M101 150C100 108 124 94 150 94C178 94 202 108 199 150C194 132 186 124 176 120C158 126 136 126 120 120C110 126 104 136 101 150Z" fill="#1E1814"/><g fill="none" stroke="#23262E" stroke-width="3.5" stroke-linejoin="round" opacity=".9"><rect x="111" y="149" width="32" height="23" rx="8"/><rect x="157" y="149" width="32" height="23" rx="8"/><path d="M143 158h14"/></g></g>
+      <g id="p-d"><path d="M20 600L34 380C40 304 88 262 150 262C212 262 260 304 266 380L280 600Z" fill="#c3ad79"/><path d="M150 262C212 262 260 304 266 380L280 600L242 600L232 380C228 322 198 284 150 276Z" fill="#98875e" opacity=".35"/><circle cx="150" cy="82" r="27" fill="#6A4428"/><path d="M130 200L130 252C138 264 162 264 170 252L170 200Z" fill="#cfa282"/><path d="M124 262C132 282 168 282 176 262Z" fill="#cfa282"/><ellipse cx="101" cy="166" rx="9" ry="13" fill="#cfa282"/><ellipse cx="199" cy="166" rx="9" ry="13" fill="#cfa282"/><ellipse cx="150" cy="160" rx="50" ry="60" fill="#EBB894"/><path d="M150 100C180 102 200 128 200 160C200 196 178 220 150 220C172 204 182 184 182 160C182 132 170 112 150 100Z" fill="#000" opacity=".06"/><path d="M100 162C96 110 122 90 150 90C180 90 206 110 200 162C198 140 190 128 178 122C160 132 132 134 112 128C106 138 102 150 100 162Z" fill="#6A4428"/></g>
+      <g id="p-e"><path d="M20 600L34 380C40 304 88 262 150 262C212 262 260 304 266 380L280 600Z" fill="#408e5b"/><path d="M150 262C212 262 260 304 266 380L280 600L242 600L232 380C228 322 198 284 150 276Z" fill="#326f47" opacity=".35"/><path d="M130 200L130 252C138 264 162 264 170 252L170 200Z" fill="#9b6846"/><path d="M124 262C132 282 168 282 176 262Z" fill="#9b6846"/><ellipse cx="101" cy="166" rx="9" ry="13" fill="#9b6846"/><ellipse cx="199" cy="166" rx="9" ry="13" fill="#9b6846"/><ellipse cx="150" cy="160" rx="50" ry="60" fill="#B07650"/><path d="M150 100C180 102 200 128 200 160C200 196 178 220 150 220C172 204 182 184 182 160C182 132 170 112 150 100Z" fill="#000" opacity=".06"/><path d="M103 142C106 108 128 98 150 98C172 98 194 108 197 142C188 124 170 116 150 116C130 116 112 124 103 142Z" fill="#1E1814" opacity=".92"/></g>
+    </defs>
   </svg>
 
   <a class="skip" href="#main">Skip to the content</a>
@@ -45,61 +56,132 @@
       <a class="wordmark" href="/" aria-label="Me&amp;Uni home"><img class="logo" src="/logo-128.png" width="40" height="40" alt=""><span>Me&amp;Uni</span></a>
       <nav aria-label="On this page">
         <a class="more" href="#how">How it works</a>
+        <a class="more" href="#unis">Universities</a>
         <a class="more" href="#safety">Safety</a>
-        <a href="#contact">Contact</a>
+        <a class="more" href="#faq">FAQs</a>
+        <a class="nav-cta js-waitlist" href="https://tally.so/r/e5BjGE">Join the waitlist</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <div class="hero">
+      <div class="glow" aria-hidden="true"></div>
       <div class="wrap">
-        <div>
-          <p class="eyebrow">For university students in the UK · 18+</p>
-          <h1>Find your people at uni.</h1>
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Beta opens 1 February 2027</p>
+          <h1>Find <em>your people</em> at&nbsp;uni.</h1>
           <p class="slogan">Because uni’s better together</p>
           <p class="lead">Me&amp;Uni is a friend-making app for verified university students. Meet people on your course, in your halls or across your city.</p>
-          <div class="pills">
-            <a class="pill pill-primary js-waitlist" href="https://tally.so/r/e5BjGE">Join the waitlist</a>
-            <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Coming soon to iPhone and Android</span>
+          <div class="actions">
+            <a class="btn btn-primary js-waitlist" href="https://tally.so/r/e5BjGE">Join the waitlist<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
           </div>
+          <ul class="ticks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Verified students</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>18+ only</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>iPhone and Android</li>
+          </ul>
         </div>
-        <aside class="beta" aria-labelledby="beta-title">
-          <span class="amp" aria-hidden="true">&amp;</span>
-          <span class="badge">Invite-only beta</span>
-          <h2 id="beta-title">The beta opens on 1&nbsp;February&nbsp;2027</h2>
-          <p>We’re starting with students at universities in Birmingham, Bristol, Coventry, Leicester and Nottingham, before Me&amp;Uni opens to everyone.</p>
-          <div class="countdown" id="countdown" data-target="2027-02-01T00:00:00Z" role="timer" aria-label="Time until the beta opens" hidden>
-            <div><span data-unit="days">0</span><small>days</small></div>
-            <div><span data-unit="hours">00</span><small>hours</small></div>
-            <div><span data-unit="minutes">00</span><small>minutes</small></div>
-            <div><span data-unit="seconds">00</span><small>seconds</small></div>
+
+        <!-- A small working copy of Discover. Without JavaScript it shows the first profile. -->
+        <figure class="demo" aria-label="Try it: a demo of the Me&amp;Uni app">
+          <div class="phone">
+            <div class="screen">
+              <div class="screen-top"><span class="wm">Me&amp;Uni</span><span class="tab-label">Discover</span></div>
+              <div class="stack" id="stack">
+                <article class="pcard bg-sage" data-match="0">
+                  <svg class="portrait" viewBox="-40 0 380 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#p-a"/></svg>
+                  <div class="stamp like" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg>Like</div>
+                  <div class="stamp pass" aria-hidden="true">Pass</div>
+                  <div class="info">
+                    <h3>Jordan, 19</h3>
+                    <p>Psychology · University of Nottingham</p>
+                    <ul><li>Climbing</li><li>Board games</li><li>Coffee</li></ul>
+                  </div>
+                </article>
+                <article class="pcard bg-rose" data-match="1">
+                  <svg class="portrait" viewBox="-40 0 380 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#p-b"/></svg>
+                  <div class="stamp like" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg>Like</div>
+                  <div class="stamp pass" aria-hidden="true">Pass</div>
+                  <div class="info">
+                    <h3>Ellie, 20</h3>
+                    <p>English · University of Bristol</p>
+                    <ul><li>Running</li><li>Live music</li><li>Baking</li></ul>
+                  </div>
+                </article>
+                <article class="pcard bg-sky" data-match="0">
+                  <svg class="portrait" viewBox="-40 0 380 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#p-c"/></svg>
+                  <div class="stamp like" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg>Like</div>
+                  <div class="stamp pass" aria-hidden="true">Pass</div>
+                  <div class="info">
+                    <h3>Sam, 21</h3>
+                    <p>Computer Science · University of Warwick</p>
+                    <ul><li>Football</li><li>Gaming</li><li>Cooking</li></ul>
+                  </div>
+                </article>
+                <article class="pcard bg-sand" data-match="1">
+                  <svg class="portrait" viewBox="-40 0 380 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#p-d"/></svg>
+                  <div class="stamp like" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg>Like</div>
+                  <div class="stamp pass" aria-hidden="true">Pass</div>
+                  <div class="info">
+                    <h3>Priya, 19</h3>
+                    <p>Law · Aston University</p>
+                    <ul><li>Debating</li><li>Films</li><li>Yoga</li></ul>
+                  </div>
+                </article>
+              </div>
+              <div class="controls">
+                <button type="button" class="ctl pass" data-swipe="left" aria-label="Pass"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+                <button type="button" class="ctl like" data-swipe="right" aria-label="Like"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></button>
+              </div>
+              <div class="match" id="match" hidden>
+                <p class="match-kicker">Nice one</p>
+                <p class="match-title">It’s a match</p>
+                <div class="match-faces">
+                  <svg viewBox="30 66 240 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" class="bg-sky"><use href="#p-e"/></svg>
+                  <svg viewBox="30 66 240 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="match-them"><use href="#p-b"/></svg>
+                </div>
+                <p class="match-text" id="match-text">You and Ellie liked each other.</p>
+                <span class="match-btn">Say hello</span>
+              </div>
+            </div>
           </div>
-          <p id="countdown-done" hidden><strong>The beta is open.</strong></p>
-          <p>Join the waitlist to get your invite. It takes 30 seconds.</p>
-          <a class="button js-waitlist" href="https://tally.so/r/e5BjGE"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Join the waitlist</a>
-          <p class="note">At another uni? Join anyway, and we’ll tell you when Me&amp;Uni reaches you. <a href="/waitlist-privacy">How we use your details</a></p>
-        </aside>
+          <figcaption><span class="hint">Try it: drag the card, or tap the buttons.</span> Illustrations only. In the app, every student has real photos.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="marquee" aria-label="Universities in the beta">
+      <div class="marquee-track">
+        <ul>
+          <li>Aston University</li><li>Birmingham City University</li><li>University of Birmingham</li><li>University of Bristol</li><li>University of the West of England</li><li>Coventry University</li><li>University of Warwick</li><li>De Montfort University</li><li>University of Leicester</li><li>Nottingham Trent University</li><li>University of Nottingham</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Aston University</li><li>Birmingham City University</li><li>University of Birmingham</li><li>University of Bristol</li><li>University of the West of England</li><li>Coventry University</li><li>University of Warwick</li><li>De Montfort University</li><li>University of Leicester</li><li>Nottingham Trent University</li><li>University of Nottingham</li>
+        </ul>
       </div>
     </div>
 
     <section aria-labelledby="why-title">
       <div class="wrap">
-        <p class="label">Why Me&amp;Uni</p>
-        <h2 id="why-title">Uni’s easier with friends</h2>
-        <p class="intro">Starting uni, changing halls or just wanting a wider circle? Me&amp;Uni helps you meet students you’d actually get on with.</p>
+        <div class="reveal">
+          <p class="label">Why Me&amp;Uni</p>
+          <h2 id="why-title">Uni’s easier with friends</h2>
+          <p class="intro">Starting uni, changing halls or just wanting a wider circle? Me&amp;Uni helps you meet students you’d actually get on with.</p>
+        </div>
         <div class="cards">
-          <div class="card">
+          <div class="card reveal">
             <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div>
             <h3>Verified students only</h3>
             <p>Everyone confirms a UK university email and passes an 18+ age check, so you know who you’re talking to.</p>
           </div>
-          <div class="card">
+          <div class="card reveal">
             <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
             <h3>Meet new people</h3>
             <p>Meet people on your course, in your halls or at other universities across your city.</p>
           </div>
-          <div class="card">
+          <div class="card reveal">
             <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></div>
             <h3>What’s on near you</h3>
             <p>Events, news and student offers for your city, all in one place.</p>
@@ -108,53 +190,144 @@
       </div>
     </section>
 
-    <section id="how" aria-labelledby="how-title">
+    <section id="how" class="how" aria-labelledby="how-title">
       <div class="wrap">
-        <p class="label">How it works</p>
-        <h2 id="how-title">Three steps to new friends</h2>
+        <div class="reveal">
+          <p class="label">How it works</p>
+          <h2 id="how-title">Three steps to new friends</h2>
+        </div>
         <ol class="steps">
-          <li>
-            <h3>Sign up with your uni email</h3>
+          <li class="reveal">
+            <div class="mini mini-code" aria-hidden="true">
+              <p class="mini-title">Check your email</p>
+              <p class="mini-sub">We sent a code to your uni address</p>
+              <div class="digits"><span>4</span><span>8</span><span>2</span><span>9</span><span>1</span><span>6</span></div>
+            </div>
+            <h3><span class="num">1</span>Sign up with your uni email</h3>
             <p>We send a code to your student address. More than 100 UK universities are included.</p>
           </li>
-          <li>
-            <h3>Swipe to find people</h3>
+          <li class="reveal">
+            <div class="mini mini-swipe" aria-hidden="true">
+              <div class="mini-card back bg-sand"><svg viewBox="-40 0 380 600" preserveAspectRatio="xMidYMid slice"><use href="#p-d"/></svg></div>
+              <div class="mini-card front bg-sage"><svg viewBox="-40 0 380 600" preserveAspectRatio="xMidYMid slice"><use href="#p-a"/></svg><span class="mini-stamp"><svg class="icon"><use href="#i-cap"/></svg></span></div>
+            </div>
+            <h3><span class="num">2</span>Swipe to find people</h3>
             <p>Like the students you’d like to meet, or pass. Nobody is ever told when you pass.</p>
           </li>
-          <li>
-            <h3>Match and chat</h3>
+          <li class="reveal">
+            <div class="mini mini-chat" aria-hidden="true">
+              <p class="bubble them">Are you going to the society fair on Thursday?</p>
+              <p class="bubble me">Yes! Meet by the entrance at 2?</p>
+              <p class="bubble them">Perfect, see you there</p>
+            </div>
+            <h3><span class="num">3</span>Match and chat</h3>
             <p>When you both like each other, it’s a match, and you can start chatting.</p>
           </li>
         </ol>
       </div>
     </section>
 
+    <section id="unis" aria-labelledby="unis-title">
+      <div class="wrap">
+        <div class="beta-panel reveal">
+          <span class="amp" aria-hidden="true">&amp;</span>
+          <div class="beta-grid">
+            <div>
+              <span class="badge">Invite-only beta</span>
+              <h2 id="unis-title">The beta opens on 1&nbsp;February&nbsp;2027</h2>
+              <p>We’re starting with students at selected universities across Birmingham, Bristol, Coventry, Leicester and Nottingham, before Me&amp;Uni opens to everyone.</p>
+              <div class="countdown" id="countdown" data-target="2027-02-01T00:00:00Z" role="timer" aria-label="Time until the beta opens" hidden>
+                <div><span data-unit="days">0</span><small>days</small></div>
+                <div><span data-unit="hours">00</span><small>hours</small></div>
+                <div><span data-unit="minutes">00</span><small>minutes</small></div>
+                <div><span data-unit="seconds">00</span><small>seconds</small></div>
+              </div>
+              <p id="countdown-done" hidden><strong>The beta is open.</strong></p>
+            </div>
+            <div class="finder">
+              <p class="finder-q" id="finder-q">Is your uni in the beta?</p>
+              <div class="cities" role="tablist" aria-labelledby="finder-q" hidden>
+                <button type="button" role="tab" id="t-bham" aria-controls="c-bham" aria-selected="true">Birmingham</button>
+                <button type="button" role="tab" id="t-bris" aria-controls="c-bris" aria-selected="false" tabindex="-1">Bristol</button>
+                <button type="button" role="tab" id="t-cov" aria-controls="c-cov" aria-selected="false" tabindex="-1">Coventry</button>
+                <button type="button" role="tab" id="t-leic" aria-controls="c-leic" aria-selected="false" tabindex="-1">Leicester</button>
+                <button type="button" role="tab" id="t-nott" aria-controls="c-nott" aria-selected="false" tabindex="-1">Nottingham</button>
+              </div>
+              <div class="city" id="c-bham" role="tabpanel" aria-labelledby="t-bham"><h3>Birmingham</h3><ul><li>Aston University</li><li>Birmingham City University</li><li>University of Birmingham</li></ul></div>
+              <div class="city" id="c-bris" role="tabpanel" aria-labelledby="t-bris"><h3>Bristol</h3><ul><li>University of Bristol</li><li>University of the West of England</li></ul></div>
+              <div class="city" id="c-cov" role="tabpanel" aria-labelledby="t-cov"><h3>Coventry</h3><ul><li>Coventry University</li><li>University of Warwick</li></ul></div>
+              <div class="city" id="c-leic" role="tabpanel" aria-labelledby="t-leic"><h3>Leicester</h3><ul><li>De Montfort University</li><li>University of Leicester</li></ul></div>
+              <div class="city" id="c-nott" role="tabpanel" aria-labelledby="t-nott"><h3>Nottingham</h3><ul><li>Nottingham Trent University</li><li>University of Nottingham</li></ul></div>
+              <a class="btn btn-light js-waitlist" href="https://tally.so/r/e5BjGE"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Join the waitlist</a>
+              <p class="note">It takes 30 seconds. At another uni? Join anyway, and we’ll tell you when Me&amp;Uni reaches you. <a href="/waitlist-privacy">How we use your details</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="safety" aria-labelledby="safety-title">
       <div class="wrap">
-        <div class="band">
+        <div class="reveal">
           <p class="label">Safety</p>
           <h2 id="safety-title">Built to keep you safe</h2>
           <p class="intro">Me&amp;Uni is only for adults at UK universities, and safety is part of every screen.</p>
-          <ul>
-            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></div><div><strong>18+ students only</strong><span>A university email and an age check for everyone.</span></div></li>
-            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></div><div><strong>Report or block anyone</strong><span>From any profile or chat. Every report is read by a person.</span></div></li>
-            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></div><div><strong>Photos checked first</strong><span>Every photo is checked before anyone else can see it.</span></div></li>
-            <li><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div><div><strong>Your location stays private</strong><span>Only ever shown as a rough distance, and only if you choose to share it.</span></div></li>
-          </ul>
-          <p class="help">Worried about someone? Email <a href="mailto:safety@meanduni.com">safety@meanduni.com</a>. If you’re in danger, call 999.</p>
+        </div>
+        <ul class="safety">
+          <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></div><div><strong>18+ students only</strong><span>University email verification and an age check for everyone.</span></div></li>
+          <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></div><div><strong>Report or block anyone</strong><span>From any profile or chat. Every report is reviewed by a real person.</span></div></li>
+          <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></div><div><strong>Photos checked first</strong><span>Every photo is checked before anyone else can see it.</span></div></li>
+          <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div><div><strong>Your location stays private</strong><span>Only ever shown as a rough distance, and only if you choose to share it.</span></div></li>
+        </ul>
+        <p class="help reveal">Worried about someone? Email <a href="mailto:safety@meanduni.com">safety@meanduni.com</a>. If you’re in danger, call 999.</p>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <div class="reveal">
+          <p class="label">FAQs</p>
+          <h2 id="faq-title">Good questions</h2>
+          <p class="intro">Something else? Email <a href="mailto:enquiries@meanduni.com">enquiries@meanduni.com</a>.</p>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Who can join?</summary>
+            <p>Students at UK universities who are 18 or over. You sign up with your university email address. During the beta, it’s open to the 11 universities above. If you’re somewhere else, join the waitlist and we’ll tell you when Me&amp;Uni reaches you.</p>
+          </details>
+          <details>
+            <summary>Is it free?</summary>
+            <p>Yes. Me&amp;Uni is free to use, and there are no payments during the beta. A Premium plan with extra features will come later.</p>
+          </details>
+          <details>
+            <summary>How do I get into the beta?</summary>
+            <p>Join the waitlist. When the beta opens on 1 February 2027, we’ll email you an invite to download the test version of the app.</p>
+          </details>
+          <details>
+            <summary>Do I only meet people from my own uni?</summary>
+            <p>No. You can meet students from every university in your city. If you’d rather only see your own uni, you can choose that in the filters.</p>
+          </details>
+          <details>
+            <summary>How do you know everyone is a real student?</summary>
+            <p>Everyone confirms their university email with a code and passes an 18+ age check. Every photo is checked before anyone else can see it, and every report is reviewed by a real person.</p>
+          </details>
+          <details>
+            <summary>What happens to my information?</summary>
+            <p>Chats are encrypted, your location is only ever shown as a rough distance, and you can download or delete your data at any time. The app’s privacy policy will be published here before the app launches.</p>
+          </details>
         </div>
       </div>
     </section>
 
     <section aria-label="Businesses and contact">
       <div class="wrap split">
-        <div class="card" id="businesses">
+        <div class="card reveal" id="businesses">
           <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></div>
           <h2>For businesses</h2>
-          <p>Local businesses and student-run businesses can reach students in their city through Me&amp;Uni’s What’s on page. Every promotion is clearly labelled.</p>
+          <p>Local businesses and student-run businesses can connect with students in their city through Me&amp;Uni’s What’s On page. All promotions are clearly labelled.</p>
           <p class="more"><a href="mailto:promotions@meanduni.com?subject=Promoting%20on%20Me%26Uni">Email promotions@meanduni.com</a> to find out more.</p>
         </div>
-        <div class="card" id="contact">
+        <div class="card reveal" id="contact">
           <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div>
           <h2>Contact us</h2>
           <ul class="contacts">
@@ -166,7 +339,18 @@
         </div>
       </div>
     </section>
+
+    <section class="final" id="join" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="final-box reveal">
+          <h2 id="final-title">Be one of the first in.</h2>
+          <p>Join the waitlist and we’ll send your invite when the beta opens.</p>
+          <a class="btn btn-light js-waitlist" href="https://tally.so/r/e5BjGE">Join the waitlist<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
   </main>
+
 
   <footer>
     <div class="wrap">
@@ -179,5 +363,6 @@
     </div>
   </footer>
   <script src="countdown.js" defer></script>
+  <script src="site.js" defer></script>
 </body>
 </html>
