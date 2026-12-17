@@ -153,4 +153,32 @@
     }
   }
 
+  // "Share with a friend": the phone's own share sheet where there is one, otherwise copy the link.
+  // Nothing is sent to us: the visitor chooses where it goes.
+  var share = document.getElementById('share');
+  var shareStatus = document.getElementById('share-status');
+  if (share) {
+    var link = 'https://meanduni.com/';
+    var say = function (text) { shareStatus.textContent = text; };
+    var copy = function () {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(link).then(
+          function () { say('Link copied. Send it to a friend.'); },
+          function () { say('Copy this link to share: meanduni.com'); }
+        );
+      } else {
+        say('Copy this link to share: meanduni.com');
+      }
+    };
+    share.hidden = false;
+    share.addEventListener('click', function () {
+      say('');
+      if (navigator.share) {
+        navigator.share({ title: 'Me&Uni', text: 'Me&Uni is a new app for making friends at uni. Join the waitlist for the beta:', url: link })
+          .catch(function (err) { if (!err || err.name !== 'AbortError') copy(); });
+      } else {
+        copy();
+      }
+    });
+  }
 })();

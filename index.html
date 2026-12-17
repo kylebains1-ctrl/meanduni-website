@@ -3,24 +3,61 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Me&amp;Uni: make friends at uni</title>
-  <meta name="description" content="Me&amp;Uni is a friend-making app for verified university students in the UK. Meet people on your course, in your halls or across your city. Coming soon to iPhone and Android.">
+  <title>Me&amp;Uni: make friends at uni, verified students only</title>
+  <meta name="description" content="A friend-making app for verified UK university students. The beta opens 1 February 2027 in Birmingham, Bristol, Coventry, Leicester and Nottingham. Join the waitlist.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#F4F1E8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0A1820" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://meanduni.com/">
-  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="fonts/Gelasio-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <meta property="og:site_name" content="Me&amp;Uni">
   <meta property="og:title" content="Me&amp;Uni: make friends at uni">
-  <meta property="og:description" content="A friend-making app for verified university students in the UK. Because uni's better together.">
+  <meta property="og:description" content="A friend-making app for verified UK university students. The beta opens 1 February 2027: join the waitlist. Because uni's better together.">
   <meta property="og:url" content="https://meanduni.com/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_GB">
-  <meta property="og:image" content="https://meanduni.com/logo-512.png">
-  <meta property="og:image:alt" content="The Me&amp;Uni logo">
+  <meta property="og:image" content="https://meanduni.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Me&amp;Uni: find your people at uni. Beta opens 1 February 2027.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Me&amp;Uni: make friends at uni">
+  <meta name="twitter:description" content="A friend-making app for verified UK university students. The beta opens 1 February 2027: join the waitlist.">
+  <meta name="twitter:image" content="https://meanduni.com/og-image.png">
+  <meta name="twitter:image:alt" content="Me&amp;Uni: find your people at uni. Beta opens 1 February 2027.">
+  <!-- Structured data for search engines. It's a data block, never run, so the Content-Security-Policy doesn't block it. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://meanduni.com/#org",
+        "name": "Me&Uni",
+        "legalName": "MEANDUNI LIMITED",
+        "url": "https://meanduni.com/",
+        "logo": "https://meanduni.com/logo-512.png",
+        "email": "enquiries@meanduni.com",
+        "slogan": "Because uni's better together",
+        "address": { "@type": "PostalAddress", "streetAddress": "65 Devizes Road", "addressLocality": "Swindon", "postalCode": "SN1 4BD", "addressCountry": "GB" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://meanduni.com/#site",
+        "name": "Me&Uni",
+        "url": "https://meanduni.com/",
+        "inLanguage": "en-GB",
+        "publisher": { "@id": "https://meanduni.com/#org" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- Line icons (Lucide, ISC licence) and the illustrated people from the app (app/src/ui/portrait.tsx), drawn once and reused below. -->
@@ -33,12 +70,12 @@
     <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
     <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
-    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9h18l-1.5-5h-15z"/><path d="M5 9v11h14V9"/><path d="M10 20v-5h4v5"/></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
     <defs>
       <g id="p-a"><path d="M20 600L34 380C40 304 88 262 150 262C212 262 260 304 266 380L280 600Z" fill="#4ca3a0"/><path d="M150 262C212 262 260 304 266 380L280 600L242 600L232 380C228 322 198 284 150 276Z" fill="#3b7f7d" opacity=".35"/><circle cx="90.7" cy="142" r="30" fill="#3A271C"/><circle cx="97.7" cy="120.7" r="30" fill="#3A271C"/><circle cx="111" cy="103.3" r="30" fill="#3A271C"/><circle cx="129.2" cy="92" r="30" fill="#3A271C"/><circle cx="150" cy="88" r="30" fill="#3A271C"/><circle cx="170.8" cy="92" r="30" fill="#3A271C"/><circle cx="189" cy="103.3" r="30" fill="#3A271C"/><circle cx="202.3" cy="120.7" r="30" fill="#3A271C"/><circle cx="209.3" cy="142" r="30" fill="#3A271C"/><circle cx="96" cy="190" r="22" fill="#3A271C"/><circle cx="204" cy="190" r="22" fill="#3A271C"/><path d="M130 200L130 252C138 264 162 264 170 252L170 200Z" fill="#ba8864"/><path d="M124 262C132 282 168 282 176 262Z" fill="#ba8864"/><ellipse cx="101" cy="166" rx="9" ry="13" fill="#ba8864"/><ellipse cx="199" cy="166" rx="9" ry="13" fill="#ba8864"/><ellipse cx="150" cy="160" rx="50" ry="60" fill="#D39A72"/><path d="M150 100C180 102 200 128 200 160C200 196 178 220 150 220C172 204 182 184 182 160C182 132 170 112 150 100Z" fill="#000" opacity=".06"/><circle cx="116" cy="122" r="19" fill="#3A271C"/><circle cx="138" cy="110" r="21" fill="#3A271C"/><circle cx="162" cy="110" r="21" fill="#3A271C"/><circle cx="184" cy="122" r="19" fill="#3A271C"/></g>
@@ -55,10 +92,13 @@
     <div class="wrap">
       <a class="wordmark" href="/" aria-label="Me&amp;Uni home"><img class="logo" src="/logo-128.png" width="40" height="40" alt=""><span>Me&amp;Uni</span></a>
       <nav aria-label="On this page">
+        <a class="more" href="#story">Our story</a>
         <a class="more" href="#how">How it works</a>
         <a class="more" href="#unis">Universities</a>
         <a class="more" href="#safety">Safety</a>
         <a class="more" href="#faq">FAQs</a>
+        <a class="more wide" href="#societies">Societies</a>
+        <a class="more wide" href="#businesses">Businesses</a>
         <a class="nav-cta js-waitlist" href="https://tally.so/r/e5BjGE">Join the waitlist</a>
       </nav>
     </div>
@@ -190,6 +230,22 @@
       </div>
     </section>
 
+    <section id="story" class="story" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <div class="reveal">
+          <p class="label">Our story</p>
+          <h2 id="story-title">The friends you make at uni can stay with you for life.</h2>
+        </div>
+        <div class="story-text reveal">
+          <p>Ask anyone about uni and they’ll tell you about the people. The flatmate who became a best mate. The person from a seminar you still message years later.</p>
+          <p>But finding them isn’t always easy. You move to a new city, onto a campus with thousands of students, and it can still feel hard to find people you really click with. That’s where Me&amp;Uni started.</p>
+          <p>Uni is more than lectures and deadlines. It’s a gym partner who keeps you going, someone to try a new society with, a study buddy for long library days, and plans that come together at the last minute. Finding those people shouldn’t come down to luck.</p>
+          <p>So we built Me&amp;Uni: an app just for students, to meet people on your course, in your halls or across your city, at your own pace and without the pressure.</p>
+          <p class="story-end">Because uni isn’t only about what you study. It’s about who you meet along the way.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="how" class="how" aria-labelledby="how-title">
       <div class="wrap">
         <div class="reveal">
@@ -204,7 +260,7 @@
               <div class="digits"><span>4</span><span>8</span><span>2</span><span>9</span><span>1</span><span>6</span></div>
             </div>
             <h3><span class="num">1</span>Sign up with your uni email</h3>
-            <p>We send a code to your student address. More than 100 UK universities are included.</p>
+            <p>We send a code to your student address. The beta starts at 11 universities in five cities.</p>
           </li>
           <li class="reveal">
             <div class="mini mini-swipe" aria-hidden="true">
@@ -276,7 +332,6 @@
         <ul class="safety">
           <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></div><div><strong>18+ students only</strong><span>University email verification and an age check for everyone.</span></div></li>
           <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></div><div><strong>Report or block anyone</strong><span>From any profile or chat. Every report is reviewed by a real person.</span></div></li>
-          <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></div><div><strong>Photos checked first</strong><span>Every photo is checked before anyone else can see it.</span></div></li>
           <li class="reveal"><div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div><div><strong>Your location stays private</strong><span>Only ever shown as a rough distance, and only if you choose to share it.</span></div></li>
         </ul>
         <p class="help reveal">Worried about someone? Email <a href="mailto:safety@meanduni.com">safety@meanduni.com</a>. If you’re in danger, call 999.</p>
@@ -309,7 +364,7 @@
           </details>
           <details>
             <summary>How do you know everyone is a real student?</summary>
-            <p>Everyone confirms their university email with a code and passes an 18+ age check. Every photo is checked before anyone else can see it, and every report is reviewed by a real person.</p>
+            <p>Everyone confirms their university email with a code and passes an 18+ age check, and every report is reviewed by a real person.</p>
           </details>
           <details>
             <summary>What happens to my information?</summary>
@@ -319,17 +374,42 @@
       </div>
     </section>
 
-    <section aria-label="Businesses and contact">
-      <div class="wrap split">
-        <div class="card reveal" id="businesses">
-          <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></div>
-          <h2>For businesses</h2>
-          <p>Local businesses and student-run businesses can connect with students in their city through Me&amp;Uni’s What’s On page. All promotions are clearly labelled.</p>
-          <p class="more"><a href="mailto:promotions@meanduni.com?subject=Promoting%20on%20Me%26Uni">Email promotions@meanduni.com</a> to find out more.</p>
+    <section id="involved" class="involved" aria-labelledby="involved-title">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="label">Get involved</p>
+          <h2 id="involved-title">Societies and businesses</h2>
+          <p class="intro">Help shape Me&amp;Uni from the start. We’re looking for a small group of founding societies and partners in the five beta cities.</p>
         </div>
-        <div class="card reveal" id="contact">
-          <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></div>
-          <h2>Contact us</h2>
+        <div class="partners">
+          <article class="card partner reveal" id="societies" aria-labelledby="societies-title">
+            <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
+            <p class="label">For societies</p>
+            <h3 id="societies-title">Become a founding society</h3>
+            <p>Run a society at one of the beta universities? Bring your members along and fill your events.</p>
+            <ul class="perks">
+              <li>Your events in the app’s <strong>News and events</strong> for your city, free during the beta</li>
+              <li>Early invites to the beta for your members</li>
+              <li>A poster with a QR code for your noticeboard and socials</li>
+            </ul>
+            <a class="btn btn-primary btn-small" href="mailto:enquiries@meanduni.com?subject=Founding%20society%20on%20Me%26Uni">Email us about your society<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="card partner reveal" id="businesses" aria-labelledby="businesses-title">
+            <div class="tile"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></div>
+            <p class="label">For businesses</p>
+            <h3 id="businesses-title">Advertise to students</h3>
+            <p>Reach verified students in your city, whether you’re a local café, a gym or a student-run business.</p>
+            <ul class="perks">
+              <li>In <strong>What’s on</strong>, next to events and news for their city</li>
+              <li>As sponsored cards in <strong>Discover</strong>, between profiles</li>
+              <li>Always clearly labelled “Sponsored” or “Student business”</li>
+            </ul>
+            <p class="offer">Joining during the beta? Talk to us about founding-partner rates.</p>
+            <a class="btn btn-primary btn-small" href="mailto:promotions@meanduni.com?subject=Advertising%20on%20Me%26Uni">Email us about advertising<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+        <div class="contact-strip reveal" id="contact" aria-labelledby="contact-title">
+          <h3 id="contact-title"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Contact us</h3>
           <ul class="contacts">
             <li><b>Enquiries</b><a href="mailto:enquiries@meanduni.com">enquiries@meanduni.com</a></li>
             <li><b>Promotions</b><a href="mailto:promotions@meanduni.com">promotions@meanduni.com</a></li>
@@ -345,7 +425,11 @@
         <div class="final-box reveal">
           <h2 id="final-title">Be one of the first in.</h2>
           <p>Join the waitlist and we’ll send your invite when the beta opens.</p>
-          <a class="btn btn-light js-waitlist" href="https://tally.so/r/e5BjGE">Join the waitlist<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="final-actions">
+            <a class="btn btn-light js-waitlist" href="https://tally.so/r/e5BjGE">Join the waitlist<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="btn btn-outline-light" id="share" hidden><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>Share with a friend</button>
+          </div>
+          <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
@@ -356,10 +440,21 @@
     <div class="wrap">
       <a class="wordmark" href="/"><img class="logo" src="/logo-128.png" width="40" height="40" alt=""><span>Me&amp;Uni</span></a>
       <p class="slogan">Because uni’s better together</p>
+      <nav class="foot-links" aria-label="More on this site">
+        <a href="#story">Our story</a>
+        <a href="#how">How it works</a>
+        <a href="#unis">Universities</a>
+        <a href="#safety">Safety</a>
+        <a href="#faq">FAQs</a>
+        <a href="#societies">For societies</a>
+        <a href="#businesses">Advertise to students</a>
+        <a href="#contact">Contact</a>
+        <a href="/waitlist-privacy">Waitlist privacy</a>
+      </nav>
       <!-- UK law requires the company's registered name, number, place of registration and registered office on its website (Companies House, checked 5 Dec 2026). -->
       <p>Me&amp;Uni is a trading name of MEANDUNI LIMITED, a company registered in England and Wales (company number 16746654). Registered office: 65 Devizes Road, Swindon, England, SN1 4BD.</p>
       <p>This website doesn’t use cookies, analytics or any tracking. The waitlist form is run by Tally, in the EU: see <a href="/waitlist-privacy">how we use your waitlist details</a>. Our web host, GitHub, keeps standard server logs, including IP addresses, for security. The app’s privacy policy and terms will be linked here before the app launches.</p>
-      <p>© 2026 MEANDUNI LIMITED</p>
+      <p>© 2026 MEANDUNI LIMITED. The font and icons are used under their <a href="/licences.txt">open-source licences</a>.</p>
     </div>
   </footer>
   <script src="countdown.js" defer></script>
